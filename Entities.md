@@ -1,5 +1,5 @@
 * User
 * Review
 * Protocol
-* User_Reviews
+* User Reviews
 * Country
