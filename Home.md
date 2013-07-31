@@ -1,1 +1,1 @@
-Welcome to the parsifal wiki!
+Parsifal is a tool to support researchers to perform systematic literature reviews.
