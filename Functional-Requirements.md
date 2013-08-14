@@ -1,2 +1,1 @@
 1. The system must maintain users, with username*, full name*, institution, country, email*, website, birth date, password*. The system must generate the user id, which won't be visible for him and will be used internally. The username and email must be unique.
-2. The system must provide an interface to 
