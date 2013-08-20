@@ -3,4 +3,4 @@ We pretend to work using only open-source languages and libraries. Python is a o
 * Python 2.7.3
 * Django 1.5.1
 * jQuery 1.10.2
-* PostegreSQL
+* PostgreSQL 9.2
